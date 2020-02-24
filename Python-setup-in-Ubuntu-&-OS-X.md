@@ -16,6 +16,6 @@ In OS X (Tested in macOS Mojave 10.14.6)
 
  #(if you don't have [Homebrew](http://brew.sh/), install it first)
 
- /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+>  /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
- brew install git
+>  brew install git
