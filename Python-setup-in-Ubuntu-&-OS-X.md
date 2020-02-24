@@ -14,8 +14,8 @@ In Ubuntu (We tested on Ubuntu Server 18.04 LTS)
 
 In OS X (Tested in macOS Mojave 10.14.6)
 
- #(if you don't have [Homebrew](http://brew.sh/), install it first)
+#(if you don't have [Homebrew](http://brew.sh/), install it first)
 
->  /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+`ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"`
 
->  brew install git
+`brew install git`
