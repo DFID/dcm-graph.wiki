@@ -16,6 +16,12 @@ In OS X (Tested in macOS Mojave 10.14.6)
 
 #(if you don't have [Homebrew](http://brew.sh/), install it first)
 
-`ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"`
+`$ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"`
 
-`brew install git`
+`$brew install git`
+
+#Install Python 3
+
+`brew install python3`
+
+#
