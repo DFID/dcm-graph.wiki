@@ -1,6 +1,6 @@
 On a fresh Ubuntu or OS X box (either locally on on AWS)....
 
-# Step 1: Update the box and install necessary dependencies (python, git, dev tools)
+## Step 1: Update the box and install necessary dependencies (python, git, dev tools) ##
 
 In Ubuntu (We tested on Ubuntu Server 18.04 LTS)
 
@@ -34,7 +34,7 @@ In OS X (Tested in macOS Mojave 10.14.6)
 
 `$ python get-pip.py`
 
-Step 2: Initiate a git repository locally and pull this repository to local machine
+## Step 2: Initiate a git repository locally and pull this repository to local machine ##
 # Create an empty directory
 `$ mkdir dcm-graph`
 
