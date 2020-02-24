@@ -33,3 +33,10 @@ In OS X (Tested in macOS Mojave 10.14.6)
 `$ curl -O https://raw.github.com/pypa/pip/master/contrib/get-pip.py`
 
 `$ python get-pip.py`
+
+Step 2: Initiate a git repository locally and pull this repository to local machine
+# Create an empty directory
+`$ mkdir dcm-graph`
+
+# Switch to the newly created directory
+`$ cd dcm-graph`
