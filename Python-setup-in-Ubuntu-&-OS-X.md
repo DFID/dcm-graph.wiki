@@ -41,7 +41,7 @@ On a fresh Ubuntu or OS X box (either locally on on AWS)....
 ### Switch to the newly created directory ###
 `$ cd dcm-graph`
 
-###Initiate git in the empty repo ###
+### Initiate git in the empty repo ###
 `$ git init`
 
 ### Pull the remote dcm-graph repository to local machine ###
