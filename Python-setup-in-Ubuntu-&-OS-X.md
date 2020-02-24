@@ -1,6 +1,6 @@
 On a fresh Ubuntu or OS X box (either locally on on AWS)....
 
-Step 1: Update the box and install necessary dependencies (python, git, dev tools)
+# Step 1: Update the box and install necessary dependencies (python, git, dev tools)
 
 In Ubuntu (We tested on Ubuntu Server 18.04 LTS)
 
@@ -14,17 +14,17 @@ In Ubuntu (We tested on Ubuntu Server 18.04 LTS)
 
 In OS X (Tested in macOS Mojave 10.14.6)
 
-#(if you don't have [Homebrew](http://brew.sh/), install it first)
+# (if you don't have [Homebrew](http://brew.sh/), install it first)
 
 `$ ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"`
 
 `$ brew install git`
 
-#Install Python 3
+# Install Python 3
 
 `$ brew install python3`
 
-#Install python package manager pip
+# Install python package manager pip
 
 `$ curl -O http://python-distribute.org/distribute_setup.py`
 
