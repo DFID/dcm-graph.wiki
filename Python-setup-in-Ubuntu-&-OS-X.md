@@ -11,3 +11,11 @@ In Ubuntu (We tested on Ubuntu Server 18.04 LTS)
 `$sudo apt-get install python3-pip`
 
 `$pip3 install pandas`
+
+In OS X (Tested in macOS Mojave 10.14.6)
+
+ #(if you don't have [Homebrew](http://brew.sh/), install it first)
+
+ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
+ brew install git
